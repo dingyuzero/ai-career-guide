@@ -1,0 +1,23 @@
+{
+  "name": "ai-career-guide",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A mobile-first career matching web app for students.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "deploy": "vite build && gh-pages -d dist"
+  },
+  "dependencies": {
+    "lucide-react": "^1.18.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.2",
+    "gh-pages": "^6.3.0",
+    "vite": "^8.0.16"
+  }
+}
